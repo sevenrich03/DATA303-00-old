@@ -1,0 +1,7 @@
+evaluation_window,evaluation_group,calibration_through,market_down,calibration_cases,distinct_signal_dates,fixed_margin,market_margin,fallback_to_fixed
+2022,walk_forward,2021,False,11,9,0.0854649233629533,0.0,False
+2022,walk_forward,2021,True,7,6,0.0854649233629533,0.0854649233629533,True
+2023,walk_forward,2022,False,15,13,0.1074431237459119,0.1208377291348989,False
+2023,walk_forward,2022,True,40,28,0.1074431237459119,0.1074431237459119,False
+2024_onward,retrospective,2023,False,28,21,0.09517905340371202,0.09517905340371202,False
+2024_onward,retrospective,2023,True,41,29,0.09517905340371202,0.11638538939513365,False

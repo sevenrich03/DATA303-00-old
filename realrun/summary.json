@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-12",
+  "code": "035420",
+  "stock_name": "NAVER",
+  "training_cutoff": "2023-12-31",
+  "latest_input_date": "2026-11-12",
+  "seed": 2,
+  "horizon_trading_days": 60,
+  "paths": 500,
+  "probability_model": "logistic_regression",
+  "probability_hit_30": 0.21777138740085472,
+  "path_model": "REVERT",
+  "lambda": 20,
+  "path_source": "generated_on_request",
+  "raw_low_q10": -0.17270784676074982,
+  "downside_adjustment": 0.09517905340371197,
+  "calibrated_low_q10": -0.2678869001644618
+}

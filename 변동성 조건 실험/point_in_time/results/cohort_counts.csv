@@ -1,0 +1,13 @@
+filter,split,past_status,outcome_status,cases
+ABS,crosses_2023_end,eligible,observed,15
+ABS,test,eligible,observed,101
+ABS,test,eligible,observed_with_halt,2
+ABS,test,eligible,pending_60_days,17
+ABS,val,eligible,observed,14
+ABS,val,past_halt_limit,observed,1
+VOL,crosses_2023_end,eligible,observed,20
+VOL,test,eligible,observed,103
+VOL,test,eligible,observed_with_halt,2
+VOL,test,eligible,pending_60_days,14
+VOL,val,eligible,observed,21
+VOL,val,past_halt_limit,observed,1

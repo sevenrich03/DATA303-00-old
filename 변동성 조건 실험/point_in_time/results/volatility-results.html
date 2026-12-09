@@ -1,0 +1,101 @@
+<section id="selloff-results-84">
+  <h2>같은 투매 사례 84건에서 비교한 결과</h2>
+  <div class="text-muted">2024년 이후 시험 구간 · 실제로 종가 +30%에 도달한 사례 29건</div>
+  <section id="selloff-forecast-comparison" data-viz-composition>
+    <div data-viz-container></div>
+    <script type="application/json" data-viz-chart>
+      {
+        "charts": [
+          {
+            "id": "selloff-hit-brier",
+            "title": "+30% 도달 확률 오차",
+            "description": "Brier 점수 · 낮을수록 좋음",
+            "height": 250,
+            "spec": {
+              "type": "horizontalBar", "y": "model", "x": "brier", "series": "filter",
+              "showValues": true, "showLegend": true, "xDomain": [0, 0.35],
+              "valueFormat": {"style": "decimal", "minimumFractionDigits": 4, "maximumFractionDigits": 4},
+              "colors": {"ABS15": "var(--chart-1)", "VOL15": "var(--chart-2)"}
+            },
+            "columns": ["model", "filter", "brier"],
+            "rows": [
+              ["로지스틱 회귀", "ABS15", 0.24078869639558387],
+              ["로지스틱 회귀", "VOL15", 0.23933608705692364],
+              ["REVERT", "ABS15", 0.2861334285714286],
+              ["REVERT", "VOL15", 0.2924753333333333]
+            ]
+          },
+          {
+            "id": "selloff-low-breaches",
+            "title": "실제 저점이 예상선보다 낮았던 사례",
+            "description": "84건 중 건수 · 적을수록 좋음",
+            "height": 250,
+            "spec": {
+              "type": "horizontalBar", "y": "stage", "x": "cases", "series": "filter",
+              "showValues": true, "showLegend": true, "xDomain": [0, 32], "xLabel": "건",
+              "colors": {"ABS15": "var(--chart-1)", "VOL15": "var(--chart-2)"}
+            },
+            "columns": ["stage", "filter", "cases"],
+            "rows": [
+              ["보정 전", "ABS15", 26], ["보정 전", "VOL15", 22],
+              ["보정 후", "ABS15", 10], ["보정 후", "VOL15", 20]
+            ]
+          }
+        ]
+      }
+    </script>
+  </section>
+  <div class="text-muted text-small">일별 80% 예측 범위가 실제 종가를 포함한 비율 · ABS15 65.1% / VOL15 63.4%</div>
+  <h3>거래비용을 반영한 모의 매매</h3>
+  <div class="text-muted">같은 84건 · 다음 거래일 시가 진입 · 왕복 비용 약 0.5%</div>
+  <section id="selloff-backtest-comparison" data-viz-composition>
+    <div data-viz-container></div>
+    <script type="application/json" data-viz-chart>
+      {
+        "charts": [
+          {
+            "id": "selloff-net-return",
+            "title": "건별 평균 순수익률",
+            "height": 250,
+            "spec": {
+              "type": "horizontalBar", "y": "rule", "x": "rate", "showValues": true, "xDomain": [0, 0.043],
+              "valueFormat": {"style": "percent", "minimumFractionDigits": 2, "maximumFractionDigits": 2},
+              "colors": {"60거래일 보유": "var(--chart-3)", "ABS15 목표·손절": "var(--chart-1)", "VOL15 목표·손절": "var(--chart-2)"}
+            },
+            "columns": ["rule", "rate"],
+            "rows": [
+              ["60거래일 보유", 0.03471010452799698],
+              ["ABS15 목표·손절", 0.007236415925409937],
+              ["VOL15 목표·손절", 0.005888812540057812]
+            ]
+          },
+          {
+            "id": "selloff-worst-single-trade",
+            "title": "가장 큰 개별 거래 낙폭",
+            "description": "낙폭의 크기 · 작을수록 좋음",
+            "height": 250,
+            "spec": {
+              "type": "horizontalBar", "y": "rule", "x": "magnitude", "showValues": true, "xDomain": [0, 0.95],
+              "valueFormat": {"style": "percent", "maximumFractionDigits": 1},
+              "colors": {"60거래일 보유": "var(--chart-3)", "ABS15 목표·손절": "var(--chart-1)", "VOL15 목표·손절": "var(--chart-2)"}
+            },
+            "columns": ["rule", "magnitude"],
+            "rows": [
+              ["60거래일 보유", 0.8093137254901961],
+              ["ABS15 목표·손절", 0.5403064623584277],
+              ["VOL15 목표·손절", 0.5602931379080613]
+            ]
+          }
+        ]
+      }
+    </script>
+  </section>
+</section>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.8.1/element.js";
+  const root = document.getElementById("selloff-results-84");
+  for (const section of root.querySelectorAll("[data-viz-composition]")) {
+    const config = JSON.parse(section.querySelector("[data-viz-chart]").textContent);
+    mountChart(section.querySelector("[data-viz-container]"), config);
+  }
+</script>

@@ -1,0 +1,5 @@
+split,abs,vol,both,abs_only,vol_only
+purged,16,21,14,2,7
+test,104,106,85,19,21
+train,259,330,211,48,119
+val,14,21,13,1,8

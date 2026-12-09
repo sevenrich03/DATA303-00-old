@@ -1,0 +1,32 @@
+{
+  "data": "data-20261206T013205Z-1-001\\data",
+  "features": [
+    "rally",
+    "dd",
+    "days_pk",
+    "speed",
+    "down_ratio",
+    "ret_z",
+    "vol_mult",
+    "att_rank",
+    "att_rank_max",
+    "rank_chg",
+    "att_surge",
+    "sig60",
+    "mkt_dd",
+    "mkt_ret20",
+    "mkt_sig20"
+  ],
+  "training_rows": 68296,
+  "training_events": 259,
+  "decoder": "REVERT",
+  "hit_loss_weight": 20.0,
+  "target": 0.3,
+  "epochs": 15,
+  "checkpoint": "final_epoch",
+  "batch_size": 256,
+  "seed": 0,
+  "sample_weight_for_events": 5.0,
+  "python": "3.12.16",
+  "torch": "2.7.1+cpu"
+}

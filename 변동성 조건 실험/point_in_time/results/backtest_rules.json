@@ -1,0 +1,10 @@
+{
+  "entry": "next market session open, skip if not executable",
+  "target_stop": "thresholds relative to signal close; trigger on executable close; exit next executable open",
+  "end": "scheduled day 60 close if executable",
+  "cost_per_side": 0.0025,
+  "target_return_vs_signal_close": 0.3,
+  "cohort": "2024 onward, sufficient observed outcome, compare strategies on same closed signals",
+  "drawdown_unit": "per trade; open entry, intervening closes, exit price",
+  "aggregation": "per-signal arithmetic returns; signals may overlap"
+}

@@ -1,0 +1,12 @@
+{
+  "lambda": 20,
+  "tail_probability": 0.1,
+  "calibration_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "calibration_cases": 69,
+  "worst_return_margin": 0.09517905340371197,
+  "first_test_year": 2024
+}
