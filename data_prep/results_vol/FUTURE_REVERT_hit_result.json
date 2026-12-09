@@ -1,0 +1,16 @@
+{
+ "run": "FUTURE_REVERT_hit",
+ "hit_loss": true,
+ "lambda_hit": 20.0,
+ "val_neg_elbo": -99.33227844285383,
+ "test_neg_elbo": -96.00794623655914,
+ "brier": 0.2330701817312291,
+ "brier_base": 0.23616878220958445,
+ "brier_lr": 0.22711295931734374,
+ "auc": 0.5760418728279907,
+ "auc_lr": 0.5486934426334169,
+ "brier_events": 0.2804702830188679,
+ "brier_lr_events": 0.23825049217613853,
+ "n_test": 2091,
+ "n_test_events": 106
+}
