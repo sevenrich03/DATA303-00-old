@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 오프라인 실행용으로 함께 묶었던 패키지 (requirements.txt로 설치)
+.deps/
+
+# 큰 데이터와 실행 산출물 (Google Drive에 보관)
+dataset.npz
+meta.csv
+daily_forecasts/
